@@ -32,8 +32,8 @@ BREAKOUT_MOMENTUM_V1,OLD_BREAKOUT,USDCAD,True,True,152,1,-34.51,INSUFFICIENT_SAM
 BREAKOUT_MOMENTUM_V1,OLD_BREAKOUT,USDCHF,True,True,152,5,-91.39,INSUFFICIENT_SAMPLE,CHECK,False,Runtime errors exist for this candidate.
 BREAKOUT_MOMENTUM_V1,OLD_BREAKOUT,USDJPY,True,True,152,5,-100.5,INSUFFICIENT_SAMPLE,CHECK,False,Runtime errors exist for this candidate.
 BREAKOUT_MOMENTUM_V1,OLD_BREAKOUT,XRP,True,True,152,6,126.21,INSUFFICIENT_SAMPLE,CHECK,False,Runtime errors exist for this candidate.
-HYP_OIL_MR_V1,HYP_OIL_MR,BRENT_FUT,True,True,3,4,-10.76,INSUFFICIENT_SAMPLE,CHECK,False,Runtime errors exist for this candidate.
-HYP_OIL_MR_V1,HYP_OIL_MR,OIL_FUT,True,True,3,4,-9.09,INSUFFICIENT_SAMPLE,CHECK,False,Runtime errors exist for this candidate.
+HYP_OIL_MR_V1,HYP_OIL_MR,BRENT_FUT,True,True,3,5,-88.82,INSUFFICIENT_SAMPLE,CHECK,False,Runtime errors exist for this candidate.
+HYP_OIL_MR_V1,HYP_OIL_MR,OIL_FUT,True,True,3,5,-106.54,INSUFFICIENT_SAMPLE,CHECK,False,Runtime errors exist for this candidate.
 MR_DEEP_VALUE_V1,OLD_MR_DEEP,AUDUSD,True,True,145,1,-37.61,INSUFFICIENT_SAMPLE,CHECK,False,Runtime errors exist for this candidate.
 MR_DEEP_VALUE_V1,OLD_MR_DEEP,BNB,True,True,145,0,0.0,INSUFFICIENT_SAMPLE,CHECK,False,Runtime errors exist for this candidate.
 MR_DEEP_VALUE_V1,OLD_MR_DEEP,BRENT_FUT,True,True,145,0,0.0,INSUFFICIENT_SAMPLE,CHECK,False,Runtime errors exist for this candidate.
@@ -168,7 +168,7 @@ MR_TARGET_1R_V1,OLD_MR_1R,XRP,True,True,149,1,68.01,INSUFFICIENT_SAMPLE,CHECK,Fa
 NEW_BNB_12H_MR,NEW_BNB_12H_MR,BNB,True,True,4,20,-178.95,WATCHLIST,CHECK,False,Runtime errors exist for this candidate.
 NEW_BNB_12H_TREND,NEW_BNB_12H_TREND,BNB,True,True,4,23,-4.45,WATCHLIST,CHECK,False,Runtime errors exist for this candidate.
 NEW_BTC_12H_MR,NEW_BTC_12H_MR,BTC,True,True,2,20,-449.33,WATCHLIST,CHECK,False,Runtime errors exist for this candidate.
-NEW_BTC_ETH_12H_PAIR,NEW_BTC_ETH_12H_PAIR,BTC_ETH_PAIR,True,True,386,0,0.0,INSUFFICIENT_SAMPLE,CHECK,False,Runtime errors exist for this candidate.
+NEW_BTC_ETH_12H_PAIR,NEW_BTC_ETH_12H_PAIR,BTC_ETH_PAIR,True,True,387,0,0.0,INSUFFICIENT_SAMPLE,CHECK,False,Runtime errors exist for this candidate.
 RMR_ADX_FALLING_ETH_4H,RMR_ADX_ETH_4H,ETH,True,True,2,3,54.58,INSUFFICIENT_SAMPLE,CHECK,False,Runtime errors exist for this candidate.
 RMR_CONFIRMATION_BTC_1D,RMR_CONFIRM_BTC_1D,BTC,True,True,15,2,106.58,INSUFFICIENT_SAMPLE,CHECK,False,Runtime errors exist for this candidate.
 RMR_LONG_ONLY_BTC_1D,RMR_LONG_BTC_1D,BTC,True,True,15,2,76.14,INSUFFICIENT_SAMPLE,CHECK,False,Runtime errors exist for this candidate.
