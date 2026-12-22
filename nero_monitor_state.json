@@ -1,23 +1,29 @@
 {
-  "BTC:WAIT_SHORT_TRIGGER:44408.04": {
+  "BTC:WAIT_SHORT_TRIGGER:44405.48": {
     "cooldown": 7
   },
-  "BTC:WAIT_SHORT_TRIGGER:44588.07": {
+  "BTC:WAIT_SHORT_TRIGGER:44408.04": {
     "cooldown": 6
   },
-  "BTC:WAIT_SHORT_TRIGGER:45352.64": {
+  "BTC:WAIT_SHORT_TRIGGER:44588.07": {
     "cooldown": 5
   },
-  "BTC:WAIT_SHORT_TRIGGER:45649.27": {
+  "BTC:WAIT_SHORT_TRIGGER:45352.64": {
     "cooldown": 4
   },
-  "BTC:WAIT_SHORT_TRIGGER:46099.92": {
-    "cooldown": 2
-  },
-  "GOLD:WAIT_LONG_TRIGGER:3657.13": {
+  "BTC:WAIT_SHORT_TRIGGER:45649.27": {
     "cooldown": 3
   },
+  "BTC:WAIT_SHORT_TRIGGER:46099.92": {
+    "cooldown": 1
+  },
+  "GOLD:WAIT_LONG_TRIGGER:3657.13": {
+    "cooldown": 2
+  },
   "GOLD:WAIT_LONG_TRIGGER:3671.31": {
-    "cooldown": 4
+    "cooldown": 3
+  },
+  "GOLD:WAIT_SHORT_TRIGGER:3591.36": {
+    "cooldown": 7
   }
 }
