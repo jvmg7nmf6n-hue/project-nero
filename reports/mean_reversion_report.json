@@ -15,7 +15,7 @@
     "fees_paid": 372.3223638700399,
     "slippage_paid_estimate": 74.40100008508217,
     "insufficient_sample": true,
-    "rejected_setup_counts": "{\"CLOSE_NOT_ABOVE_MA200\": 2083, \"CLOSE_NOT_BELOW_LOWER_BB\": 3721, \"OPEN_TRADE_EXISTS\": 160, \"RSI_NOT_BELOW_35\": 3229, \"TARGET_NOT_ABOVE_ENTRY\": 2002}"
+    "rejected_setup_counts": "{\"CLOSE_NOT_ABOVE_MA200\": 2083, \"CLOSE_NOT_BELOW_LOWER_BB\": 3725, \"OPEN_TRADE_EXISTS\": 165, \"RSI_NOT_BELOW_35\": 3230, \"TARGET_NOT_ABOVE_ENTRY\": 2002}"
   },
   {
     "asset": "BTC",
@@ -33,7 +33,7 @@
     "fees_paid": 477.51438581988117,
     "slippage_paid_estimate": 95.44790435711438,
     "insufficient_sample": false,
-    "rejected_setup_counts": "{\"CLOSE_NOT_ABOVE_MA200\": 2492, \"CLOSE_NOT_BELOW_LOWER_BB\": 3893, \"OPEN_TRADE_EXISTS\": 213, \"RSI_NOT_BELOW_35\": 3302, \"TARGET_NOT_ABOVE_ENTRY\": 2044}"
+    "rejected_setup_counts": "{\"CLOSE_NOT_ABOVE_MA200\": 2492, \"CLOSE_NOT_BELOW_LOWER_BB\": 3896, \"OPEN_TRADE_EXISTS\": 218, \"RSI_NOT_BELOW_35\": 3303, \"TARGET_NOT_ABOVE_ENTRY\": 2044}"
   },
   {
     "asset": "DOGE",
@@ -51,7 +51,7 @@
     "fees_paid": 170.82311774558863,
     "slippage_paid_estimate": 34.1378755882897,
     "insufficient_sample": true,
-    "rejected_setup_counts": "{\"CLOSE_NOT_ABOVE_MA200\": 2688, \"CLOSE_NOT_BELOW_LOWER_BB\": 3828, \"OPEN_TRADE_EXISTS\": 153, \"RSI_NOT_BELOW_35\": 3282, \"TARGET_NOT_ABOVE_ENTRY\": 1922}"
+    "rejected_setup_counts": "{\"CLOSE_NOT_ABOVE_MA200\": 2695, \"CLOSE_NOT_BELOW_LOWER_BB\": 3833, \"OPEN_TRADE_EXISTS\": 153, \"RSI_NOT_BELOW_35\": 3285, \"TARGET_NOT_ABOVE_ENTRY\": 1922}"
   },
   {
     "asset": "ETH",
@@ -69,7 +69,7 @@
     "fees_paid": 339.370311342072,
     "slippage_paid_estimate": 68.04888308996634,
     "insufficient_sample": false,
-    "rejected_setup_counts": "{\"CLOSE_NOT_ABOVE_MA200\": 2293, \"CLOSE_NOT_BELOW_LOWER_BB\": 3856, \"OPEN_TRADE_EXISTS\": 134, \"RSI_NOT_BELOW_35\": 3309, \"TARGET_NOT_ABOVE_ENTRY\": 2064}"
+    "rejected_setup_counts": "{\"CLOSE_NOT_ABOVE_MA200\": 2293, \"CLOSE_NOT_BELOW_LOWER_BB\": 3861, \"OPEN_TRADE_EXISTS\": 139, \"RSI_NOT_BELOW_35\": 3311, \"TARGET_NOT_ABOVE_ENTRY\": 2064}"
   },
   {
     "asset": "NEAR",
@@ -87,7 +87,7 @@
     "fees_paid": 83.05549375684183,
     "slippage_paid_estimate": 16.625076772433108,
     "insufficient_sample": true,
-    "rejected_setup_counts": "{\"CLOSE_NOT_ABOVE_MA200\": 2515, \"CLOSE_NOT_BELOW_LOWER_BB\": 3879, \"OPEN_TRADE_EXISTS\": 106, \"RSI_NOT_BELOW_35\": 3232, \"TARGET_NOT_ABOVE_ENTRY\": 1960}"
+    "rejected_setup_counts": "{\"CLOSE_NOT_ABOVE_MA200\": 2522, \"CLOSE_NOT_BELOW_LOWER_BB\": 3883, \"OPEN_TRADE_EXISTS\": 106, \"RSI_NOT_BELOW_35\": 3238, \"TARGET_NOT_ABOVE_ENTRY\": 1960}"
   },
   {
     "asset": "PAXG",
@@ -105,7 +105,7 @@
     "fees_paid": 411.11128554562134,
     "slippage_paid_estimate": 82.25599361684242,
     "insufficient_sample": false,
-    "rejected_setup_counts": "{\"CLOSE_NOT_ABOVE_MA200\": 2577, \"CLOSE_NOT_BELOW_LOWER_BB\": 3887, \"DAILY_LOSS_GUARD\": 30, \"OPEN_TRADE_EXISTS\": 111, \"RSI_NOT_BELOW_35\": 3278, \"TARGET_NOT_ABOVE_ENTRY\": 1966}"
+    "rejected_setup_counts": "{\"CLOSE_NOT_ABOVE_MA200\": 2584, \"CLOSE_NOT_BELOW_LOWER_BB\": 3891, \"DAILY_LOSS_GUARD\": 30, \"OPEN_TRADE_EXISTS\": 111, \"RSI_NOT_BELOW_35\": 3283, \"TARGET_NOT_ABOVE_ENTRY\": 1966}"
   },
   {
     "asset": "SOL",
@@ -123,42 +123,42 @@
     "fees_paid": 367.81503836917693,
     "slippage_paid_estimate": 73.56376458373731,
     "insufficient_sample": false,
-    "rejected_setup_counts": "{\"CLOSE_NOT_ABOVE_MA200\": 2582, \"CLOSE_NOT_BELOW_LOWER_BB\": 3890, \"OPEN_TRADE_EXISTS\": 250, \"RSI_NOT_BELOW_35\": 3269, \"TARGET_NOT_ABOVE_ENTRY\": 1920}"
+    "rejected_setup_counts": "{\"CLOSE_NOT_ABOVE_MA200\": 2588, \"CLOSE_NOT_BELOW_LOWER_BB\": 3895, \"OPEN_TRADE_EXISTS\": 250, \"RSI_NOT_BELOW_35\": 3271, \"TARGET_NOT_ABOVE_ENTRY\": 1920}"
   },
   {
     "asset": "XRP",
-    "total_trades": 17,
-    "win_rate": 0.4117647058823529,
-    "net_pnl": -238.40561309329263,
-    "expectancy_r": -0.1531403059348219,
-    "profit_factor": 0.7617976047190077,
+    "total_trades": 18,
+    "win_rate": 0.3888888888888889,
+    "net_pnl": -351.50476263958916,
+    "expectancy_r": -0.2089999273517453,
+    "profit_factor": 0.6844525848862345,
     "max_drawdown": -0.051070745444827946,
     "average_win": 108.92107396544917,
-    "average_loss": -100.08531308514368,
-    "average_holding_hours": 10.176470588235293,
+    "average_loss": -101.26838912706667,
+    "average_holding_hours": 9.777777777777779,
     "consecutive_wins": 2,
     "consecutive_losses": 4,
-    "fees_paid": 233.3690222739807,
-    "slippage_paid_estimate": 46.674811772960005,
+    "fees_paid": 247.45341081025597,
+    "slippage_paid_estimate": 49.511492432417064,
     "insufficient_sample": true,
-    "rejected_setup_counts": "{\"CLOSE_NOT_ABOVE_MA200\": 2727, \"CLOSE_NOT_BELOW_LOWER_BB\": 3809, \"OPEN_TRADE_EXISTS\": 156, \"RSI_NOT_BELOW_35\": 3197, \"TARGET_NOT_ABOVE_ENTRY\": 1881}"
+    "rejected_setup_counts": "{\"CLOSE_NOT_ABOVE_MA200\": 2733, \"CLOSE_NOT_BELOW_LOWER_BB\": 3813, \"OPEN_TRADE_EXISTS\": 158, \"RSI_NOT_BELOW_35\": 3197, \"TARGET_NOT_ABOVE_ENTRY\": 1881}"
   },
   {
     "asset": "COMBINED",
-    "total_trades": 153,
-    "win_rate": 0.42483660130718953,
-    "net_pnl": -2850.911627647941,
-    "expectancy_r": -0.305947805957188,
-    "profit_factor": 0.661698955487046,
+    "total_trades": 154,
+    "win_rate": 0.42207792207792205,
+    "net_pnl": -2964.0107771942376,
+    "expectancy_r": -0.31148459612265716,
+    "profit_factor": 0.652936021276986,
     "max_drawdown": -0.15501602166750075,
     "average_win": 85.78819080713698,
-    "average_loss": -95.76300034218006,
-    "average_holding_hours": 9.052614380900508,
+    "average_loss": -95.95778853548474,
+    "average_holding_hours": 9.013311690115438,
     "consecutive_wins": 6,
     "consecutive_losses": 9,
-    "fees_paid": 2455.381018723203,
-    "slippage_paid_estimate": 491.15530986642545,
+    "fees_paid": 2469.465407259478,
+    "slippage_paid_estimate": 493.9919905258825,
     "insufficient_sample": false,
-    "rejected_setup_counts": "{\"CLOSE_NOT_ABOVE_MA200\": 19957, \"CLOSE_NOT_BELOW_LOWER_BB\": 30763, \"DAILY_LOSS_GUARD\": 30, \"OPEN_TRADE_EXISTS\": 1283, \"RSI_NOT_BELOW_35\": 26098, \"TARGET_NOT_ABOVE_ENTRY\": 15759}"
+    "rejected_setup_counts": "{\"CLOSE_NOT_ABOVE_MA200\": 19990, \"CLOSE_NOT_BELOW_LOWER_BB\": 30797, \"DAILY_LOSS_GUARD\": 30, \"OPEN_TRADE_EXISTS\": 1300, \"RSI_NOT_BELOW_35\": 26118, \"TARGET_NOT_ABOVE_ENTRY\": 15759}"
   }
 ]
