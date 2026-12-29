@@ -2,17 +2,17 @@
   "summary": {
     "schema_version": "bellwether_calibration_v1",
     "preregistration_version": "calibration_v1",
-    "total_records": 240,
+    "total_records": 241,
     "status_counts": {
-      "NOT_A_PROBABILITY": 121,
+      "NOT_A_PROBABILITY": 122,
       "DATA_QUALITY_FAIL": 103,
       "UNRESOLVABLE": 14,
       "SOURCE_MISMATCH": 1,
       "PENDING": 1
     },
-    "legacy_prediction_rows": 342,
+    "legacy_prediction_rows": 343,
     "heartbeat": {
-      "heartbeat_records": 346,
+      "heartbeat_records": 347,
       "expected_records_7d": 28,
       "fire_rate_7d": 0.714,
       "missed_cycles_7d": 8,
@@ -26,9 +26,9 @@
       "asset": "BTC",
       "schema_version": "bellwether_calibration_v1",
       "preregistration_version": "calibration_v1",
-      "total_records": 120,
+      "total_records": 121,
       "probability_valid_resolved": 0,
-      "not_probability_resolved": 118,
+      "not_probability_resolved": 119,
       "pending": 1,
       "source_mismatch": 1,
       "data_quality_fail": 0,
